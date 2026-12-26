@@ -51,7 +51,7 @@ const T = {
 
   cs: {
     'meta.title': 'Apartment Clara · Benalmádena – apartmán s bazénem 400 m od pláže',
-    'meta.desc': 'Světlý apartmán 70 m² v 8. patře s balkonem s výhledem na bazén, zahradu a moře. 2 ložnice, až 4 hosté, 400 m od pláže v Benalmádeně na Costa del Sol. Domluvíte se česky.',
+    'meta.desc': 'Světlý apartmán 70 m² v 8. patře se zaskleným balkonem a výhledem na bazén, zahradu a moře. 2 ložnice, až 4 hosté, 400 m od pláže v Benalmádeně na Costa del Sol. Domluvíte se česky.',
     'a11y.skip': 'Přeskočit na obsah',
     'nav.label': 'Hlavní navigace',
     'nav.apartment': 'Apartmán',
@@ -68,7 +68,7 @@ const T = {
     'cta.onBooking': 'Na Booking.com',
 
     'hero.eyebrow': 'Benalmádena · Costa del Sol · Španělsko',
-    'hero.lead': 'Světlý apartmán v 8. patře s balkonem s výhledem na bazén, zahradu a moře – na pláž to máte jen 400 metrů.',
+    'hero.lead': 'Světlý apartmán v 8. patře se zaskleným balkonem a výhledem na bazén, zahradu a moře – na pláž to máte jen 400 metrů.',
     'fact.bedrooms': '2 ložnice',
     'fact.guests': 'Až 4 hosté',
     'fact.pool': 'Bazén a zahrada',
@@ -89,14 +89,14 @@ const T = {
 
     'apt.eyebrow': 'Apartmán',
     'apt.title': 'Místo pro čtyři a vše pro pohodovou dovolenou',
-    'apt.text': 'Apartmán Clara má 70 m² a najdete ho v 8., předposledním patře domu s výtahem. Čeká na vás prostorný obývací pokoj s kuchyní a jídelním stolem, dvě samostatné ložnice, koupelna se sprchovým koutem a balkon, kde si můžete dát snídani s výhledem. Ložní prádlo, ručníky i toaletní potřeby jsou samozřejmostí.',
+    'apt.text': 'Apartmán Clara má 70 m² a najdete ho v 8., předposledním patře domu s výtahem. Čeká na vás prostorný obývací pokoj s kuchyní a jídelním stolem, dvě samostatné ložnice, koupelna se sprchovým koutem a zasklený balkon, kde si můžete dát snídani s výhledem, i když zrovna fouká. Ložní prádlo, ručníky i toaletní potřeby jsou samozřejmostí.',
     'room.living.t': 'Obývací pokoj s kuchyní',
     'room.living.d': 'Dvě pohovky, jídelní stůl pro čtyři a Smart TV',
     'room.bed.t': 'Dvě ložnice',
     'room.bed.d': 'Jedna manželská a jedna velká manželská postel',
     'room.bath.t': 'Koupelna',
     'room.bath.d': 'Sprchový kout, ručníky a toaletní potřeby',
-    'room.balcony.t': 'Balkon',
+    'room.balcony.t': 'Zasklený balkon',
     'room.balcony.d': 'Stolek a židle s výhledem na bazén a moře',
     'amen.title': 'Vybavení',
     'amen.ac': 'Klimatizace',
@@ -110,7 +110,7 @@ const T = {
     'amen.washer': 'Pračka',
     'amen.linen': 'Ložní prádlo a ručníky',
     'amen.cot': 'Dětská postýlka zdarma',
-    'amen.balcony': 'Balkon s posezením',
+    'amen.balcony': 'Zasklený balkon s posezením',
     'amen.lift': 'Výtah',
     'amen.selfcheckin': 'Self check-in',
     'amen.pool': 'Sezónní venkovní bazén',
@@ -121,7 +121,7 @@ const T = {
     'gal.view': 'Výhled z balkonu: bazén, zahrada a moře',
     'gal.1': 'Obývací pokoj se dvěma pohovkami a jídelním stolem',
     'gal.2': 'Propojená kuchyň, jídelna a obývací pokoj',
-    'gal.3': 'Balkon s výhledem na bazén a moře',
+    'gal.3': 'Zasklený balkon s výhledem na bazén a moře',
     'gal.4': 'Kuchyň s troubou, varnou deskou a pračkou',
     'gal.5': 'Kávovar, horkovzdušná fritéza, konvice a toustovač',
     'gal.6': 'Ložnice s manželskou postelí',
@@ -176,8 +176,13 @@ const T = {
     'ex.more': 'Další tipy',
     'ex.tip.cable': '<strong>Lanovka</strong> na horu Calamorro – výhled na celé pobřeží.',
     'ex.tip.malaga': '<strong>Málaga</strong> – asi 30 minut vlakem: pevnost Alcazaba, katedrála a Picassovo muzeum.',
-    'ex.tip.bonanza': '<strong>Náš tip na večer:</strong> Plaza Bonanza s řadou restaurací a barů.',
+    'ex.tip.bonanza': '<strong>Náš tip na večer:</strong> náměstí Plaza Bonanza a kousek od něj Plaza Ibensa – na obou je řada restaurací a barů a dojdete tam asi za 4 minuty.',
     'ex.tip.trips': '<strong>Výlety autem:</strong> Mijas (25 min), Marbella (35 min), Nerja (1 h), Caminito del Rey (1 h), Ronda (1,5 h), Granada (1 h 45 min).',
+    'ex.map': 'Naše oblíbená místa na mapě',
+    'ex.mapText': 'Vyberte místo a hned uvidíte, kde je.',
+    'ex.mapTouch': 'Mapou posunete dvěma prsty.',
+    'place.cable': 'Lanovka',
+    'place.stupa': 'Buddhistická stúpa',
 
     'rev.eyebrow': 'Hodnocení hostů',
     'rev.count': '38 hodnocení na Booking.com',
@@ -286,7 +291,7 @@ const T = {
 
   es: {
     'meta.title': 'Apartment Clara · Benalmádena – apartamento con piscina a 400 m de la playa',
-    'meta.desc': 'Luminoso apartamento de 70 m² en la 8.ª planta con balcón y vistas a la piscina, el jardín y el mar. 2 dormitorios, hasta 4 huéspedes, a 400 m de la playa en Benalmádena, Costa del Sol.',
+    'meta.desc': 'Luminoso apartamento de 70 m² en la 8.ª planta con balcón acristalado y vistas a la piscina, el jardín y el mar. 2 dormitorios, hasta 4 huéspedes, a 400 m de la playa en Benalmádena, Costa del Sol.',
     'a11y.skip': 'Saltar al contenido',
     'nav.label': 'Navegación principal',
     'nav.apartment': 'Apartamento',
@@ -303,7 +308,7 @@ const T = {
     'cta.onBooking': 'En Booking.com',
 
     'hero.eyebrow': 'Benalmádena · Costa del Sol · España',
-    'hero.lead': 'Un luminoso apartamento en la 8.ª planta con balcón y vistas a la piscina, el jardín y el mar, a solo 400 m de la playa.',
+    'hero.lead': 'Un luminoso apartamento en la 8.ª planta con balcón acristalado y vistas a la piscina, el jardín y el mar, a solo 400 m de la playa.',
     'fact.bedrooms': '2 dormitorios',
     'fact.guests': 'Hasta 4 huéspedes',
     'fact.pool': 'Piscina y jardín',
@@ -324,14 +329,14 @@ const T = {
 
     'apt.eyebrow': 'El apartamento',
     'apt.title': 'Espacio para cuatro y todo para unas vacaciones tranquilas',
-    'apt.text': 'Apartment Clara tiene 70 m² y está en la 8.ª planta, la penúltima, de un edificio con ascensor. Cuenta con un amplio salón con cocina y mesa de comedor, dos dormitorios independientes, un baño con plato de ducha y un balcón donde desayunar con vistas. Ropa de cama, toallas y artículos de aseo incluidos.',
+    'apt.text': 'Apartment Clara tiene 70 m² y está en la 8.ª planta, la penúltima, de un edificio con ascensor. Cuenta con un amplio salón con cocina y mesa de comedor, dos dormitorios independientes, un baño con plato de ducha y un balcón acristalado donde desayunar con vistas, incluso cuando hace viento. Ropa de cama, toallas y artículos de aseo incluidos.',
     'room.living.t': 'Salón con cocina',
     'room.living.d': 'Dos sofás, mesa de comedor para cuatro y Smart TV',
     'room.bed.t': 'Dos dormitorios',
     'room.bed.d': 'Una cama doble y una cama doble grande',
     'room.bath.t': 'Baño',
     'room.bath.d': 'Plato de ducha, toallas y artículos de aseo',
-    'room.balcony.t': 'Balcón',
+    'room.balcony.t': 'Balcón acristalado',
     'room.balcony.d': 'Mesa y sillas con vistas a la piscina y al mar',
     'amen.title': 'Equipamiento',
     'amen.ac': 'Aire acondicionado',
@@ -345,7 +350,7 @@ const T = {
     'amen.washer': 'Lavadora',
     'amen.linen': 'Ropa de cama y toallas',
     'amen.cot': 'Cuna gratis bajo petición',
-    'amen.balcony': 'Balcón con mesa y sillas',
+    'amen.balcony': 'Balcón acristalado con mesa y sillas',
     'amen.lift': 'Ascensor',
     'amen.selfcheckin': 'Check-in autónomo',
     'amen.pool': 'Piscina exterior de temporada',
@@ -356,7 +361,7 @@ const T = {
     'gal.view': 'Vistas desde el balcón: piscina, jardín y mar',
     'gal.1': 'Salón con dos sofás y mesa de comedor',
     'gal.2': 'Cocina, comedor y salón en un espacio abierto',
-    'gal.3': 'Balcón con vistas a la piscina y al mar',
+    'gal.3': 'Balcón acristalado con vistas a la piscina y al mar',
     'gal.4': 'Cocina con horno, placa y lavadora',
     'gal.5': 'Cafetera, freidora de aire, hervidor y tostadora',
     'gal.6': 'Dormitorio con cama doble',
@@ -411,8 +416,13 @@ const T = {
     'ex.more': 'Más ideas',
     'ex.tip.cable': '<strong>Teleférico</strong> al monte Calamorro: vistas panorámicas de toda la costa.',
     'ex.tip.malaga': '<strong>Málaga</strong>, a unos 30 minutos en tren: la Alcazaba, la catedral y el Museo Picasso.',
-    'ex.tip.bonanza': '<strong>Nuestro consejo para la noche:</strong> la Plaza Bonanza, llena de restaurantes y bares.',
+    'ex.tip.bonanza': '<strong>Nuestro consejo para la noche:</strong> la Plaza Bonanza y, muy cerca, la Plaza Ibensa: dos plazas llenas de restaurantes y bares, a unos 4 minutos a pie.',
     'ex.tip.trips': '<strong>Excursiones en coche:</strong> Mijas (25 min), Marbella (35 min), Nerja (1 h), Caminito del Rey (1 h), Ronda (1,5 h), Granada (1 h 45 min).',
+    'ex.map': 'Nuestros rincones favoritos en el mapa',
+    'ex.mapText': 'Elige un lugar y verás dónde está.',
+    'ex.mapTouch': 'Mueve el mapa con dos dedos.',
+    'place.cable': 'Teleférico',
+    'place.stupa': 'Estupa budista',
 
     'rev.eyebrow': 'Opiniones',
     'rev.count': '38 opiniones en Booking.com',
@@ -594,6 +604,7 @@ function applyContacts() {
 // ===== Přepínač jazyků =====
 document.querySelectorAll('[data-set-lang]').forEach(button => button.addEventListener('click', () => {
   applyLang(button.dataset.setLang);
+  renderPlaceNames();
   renderCalendar();
   checkDates();
   try { localStorage.setItem('lang', lang); } catch {}
@@ -650,6 +661,80 @@ lightbox.addEventListener('touchend', e => {
   if (Math.abs(dx) > 50) showShot(current + (dx < 0 ? 1 : -1));
   touchX = null;
 });
+
+// ===== Mapa oblíbených míst =====
+// Místa bere ze seznamu .places v index.html. Mapová knihovna se stáhne, až když se návštěvník k mapě blíží;
+// když se nenačte, mapa se skryje a seznam dál funguje jako odkazy do Google Maps.
+const placesMap = document.getElementById('places-map');
+const placeLinks = [...document.querySelectorAll('.places a')];
+let favMap = null;
+
+function loadLeaflet() {
+  const url = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min';
+  const load = (tag, attrs) => new Promise((resolve, reject) => {
+    document.head.append(Object.assign(document.createElement(tag), { crossOrigin: 'anonymous', onload: resolve, onerror: reject }, attrs));
+  });
+  return Promise.all([
+    load('link', { rel: 'stylesheet', href: `${url}.css`, integrity: 'sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==' }),
+    load('script', { src: `${url}.js`, integrity: 'sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==' }),
+  ]);
+}
+
+function drawPlaces() {
+  const places = placeLinks.map(link => link.dataset.at.split(',').map(Number));
+  // na telefonu se jedním prstem posouvá stránka, mapa dvěma
+  const map = favMap = L.map(placesMap, { dragging: !L.Browser.mobile, scrollWheelZoom: false, zoomSnap: .25 });
+  map.attributionControl.setPrefix(false);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+  }).addTo(map);
+
+  // široká mapa ukáže všechna místa; na užší by špendlíky splynuly, tak začne těmi, kam se dá dojít pěšky
+  const width = placesMap.clientWidth;
+  const wide = width > 980;
+  const side = width > 600 ? 150 : 24;   // místo na popisky u krajů mapy (na telefonu popisky nejsou)
+  map.fitBounds(wide ? places : places.filter(at => map.distance(places[0], at) < 1200), {
+    paddingTopLeft: [wide ? 24 : side, 32],
+    paddingBottomRight: [side, 32],
+  });
+
+  placeLinks.forEach((link, i) => {
+    const home = i === 0;
+    const size = home ? 36 : 28;
+    const icon = L.divIcon({
+      className: `place-pin${home ? ' is-home' : ''}${link.dataset.side === 'left' ? ' is-left' : ''}`,
+      html: link.innerHTML,   // ikona a název ze seznamu
+      iconSize: [size, size],
+      popupAnchor: [0, -size / 2],
+    });
+    // klávesnicí se místa vybírají v seznamu, špendlíky proto nemusí být v pořadí tabulátoru
+    const marker = L.marker(places[i], { icon, keyboard: false, riseOnHover: true, zIndexOffset: home ? 1000 : 0 }).addTo(map);
+    marker.bindPopup(() => `<strong>${link.textContent.trim()}</strong>
+      <a href="${link.href}" target="_blank" rel="noopener">${document.querySelector('[data-i18n="loc.gmaps"]').textContent}</a>`);
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      placesMap.scrollIntoView({ block: 'nearest' });
+      map.once('moveend', () => marker.openPopup());
+      map.setView(places[i], 16);
+    });
+  });
+}
+
+// po přepnutí jazyka: názvy u špendlíků podle seznamu, otevřená bublina se zavře
+function renderPlaceNames() {
+  favMap?.closePopup();
+  document.querySelectorAll('.place-pin span').forEach((el, i) => { el.textContent = placeLinks[i].textContent.trim(); });
+}
+
+new IntersectionObserver((entries, observer) => {
+  if (!entries.some(entry => entry.isIntersecting)) return;
+  observer.disconnect();
+  loadLeaflet().then(drawPlaces).catch(err => {
+    console.warn('Mapa se nenačetla:', err);
+    placesMap.hidden = true;
+  });
+}, { rootMargin: '600px' }).observe(placesMap);
 
 // ===== Poptávkový formulář: pošle poptávku Google skriptu (potvrzení hostovi + e-mail nám) =====
 const form = document.getElementById('inquiry');

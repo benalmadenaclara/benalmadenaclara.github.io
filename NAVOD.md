@@ -114,6 +114,16 @@ Jazyk se vybere podle prohlížeče, jde přepnout vpravo nahoře, odkaz na konk
 Každý text má klíč, např. `data-i18n="apt.text"`. Anglická verze je v `index.html`,
 česká a španělská pod stejným klíčem v `script.js`. Při změně upravte všechny tři.
 
+## Mapa oblíbených míst
+Místa na druhé mapě (sekce Tipy na výlety) jsou v `index.html` v seznamu `<ul class="places">`, každé místo je jeden řádek:
+- `data-at` – poloha (šířka,délka); zjistíte ji v Google Maps kliknutím pravým tlačítkem na místo,
+- `data-side="left"` – popisek bude vlevo od špendlíku (když by se vpravo překrýval s jiným),
+- `href` – kam vede „Otevřít v Google Maps“. Vyzkoušejte, že otevře správné místo: u náměstí tam dejte radši polohu
+  (`query=36.5963%2C-4.5260`), protože podle názvu Google nabídne cizí apartmány.
+
+První v seznamu je apartmán. Špendlíky, popisky a výřez mapy se udělají samy. Mapa je z OpenStreetMap (knihovna Leaflet);
+kdyby se nenačetla, seznam dál funguje jako odkazy do Google Maps.
+
 ## Co ještě doplnit
 1. Andaluské registrační číslo (VFT/MA/…), až bude – do patičky v `index.html` vedle CRU.
 2. Fotky interiéru ve vyšším rozlišení: stačí přepsat soubory v `img/` (stejné názvy).
