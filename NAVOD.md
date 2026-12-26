@@ -125,8 +125,8 @@ První v seznamu je apartmán. Špendlíky, popisky a výřez mapy se udělají 
 kdyby se nenačetla, seznam dál funguje jako odkazy do Google Maps.
 
 ## Galerie
-Fotky v galerii jsou v `index.html` v bloku `<div class="gallery">`, jedna fotka = jeden řádek (20 fotek, místnosti jsou nafocené
-po rekonstrukci v prosinci 2026). Popisky jsou v `script.js` pod `gal.…` a anglicky přímo u fotky.
+Fotky v galerii jsou v `index.html` v bloku `<div class="gallery">`, jedna fotka = jeden řádek (místnosti jsou nafocené
+po rekonstrukci v prosinci 2026; upravené fotky, které na webu nejsou, jsou v `nepouzite-fotky/`). Popisky jsou v `script.js` pod `gal.…` a anglicky přímo u fotky.
 - **Výměna fotky:** přepište soubor v `img/` stejným názvem a nechte stejnou orientaci (na šířku / na výšku).
 - `g-big` = velká dlaždice, `g-tall` = na výšku. Když se změní počet nebo pořadí fotek, zkontrolujte, že v mřížce nezůstalo prázdné místo.
 
