@@ -268,6 +268,8 @@ svg.i {
 
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
 
+.best-price { display: flex; align-items: center; gap: 8px; margin: 14px 0 0; color: var(--sun-ink); font-size: .95rem; font-weight: 600; }
+.best-price svg.i { flex: none; }
 .czech-badge {
   display: inline-flex;
   align-items: center;

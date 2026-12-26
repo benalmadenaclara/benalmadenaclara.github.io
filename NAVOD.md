@@ -19,7 +19,7 @@ Jazyk se vybere podle prohlížeče, jde přepnout vpravo nahoře, odkaz na konk
 - `tools/poptavky.gs` – Google skript: poptávky, rezervace, e-maily hostům, hlídání zpráv a plateb a aktuální obsazenost (viz níže)
 - `.github/workflows/web.yml` – automatická úloha: obnoví zálohu obsazenosti a kurz a při změně web znovu zveřejní
   (nastavená po 10 minutách, GitHub ji ale reálně pouští zhruba jednou za hodinu)
-- `PXL_*.jpg`, `Photos-1-001.zip` – zdrojové fotky z telefonu, do repozitáře ani na web se nenahrávají
+- `PXL_*.jpg`, `Photos-1-001.zip`, `WhatsApp*.zip` – zdrojové fotky z telefonu, do repozitáře ani na web se nenahrávají
 
 ## Jak funguje obsazenost
 - Kalendář na webu ukazuje obsazené noci z Bookingu (rezervace i ručně zavřené dny) a z Google kalendáře
@@ -124,8 +124,13 @@ Místa na druhé mapě (sekce Tipy na výlety) jsou v `index.html` v seznamu `<u
 První v seznamu je apartmán. Špendlíky, popisky a výřez mapy se udělají samy. Mapa je z OpenStreetMap (knihovna Leaflet);
 kdyby se nenačetla, seznam dál funguje jako odkazy do Google Maps.
 
+## Galerie
+Fotky v galerii jsou v `index.html` v bloku `<div class="gallery">`, jedna fotka = jeden řádek (20 fotek, místnosti jsou nafocené
+po rekonstrukci v prosinci 2026). Popisky jsou v `script.js` pod `gal.…` a anglicky přímo u fotky.
+- **Výměna fotky:** přepište soubor v `img/` stejným názvem a nechte stejnou orientaci (na šířku / na výšku).
+- `g-big` = velká dlaždice, `g-tall` = na výšku. Když se změní počet nebo pořadí fotek, zkontrolujte, že v mřížce nezůstalo prázdné místo.
+
 ## Co ještě doplnit
 1. Andaluské registrační číslo (VFT/MA/…), až bude – do patičky v `index.html` vedle CRU.
-2. Fotky interiéru ve vyšším rozlišení: stačí přepsat soubory v `img/` (stejné názvy).
-3. Hodnocení z Bookingu (9,0 / 38 recenzí a dílčí známky) je napsané natvrdo – občas aktualizovat
+2. Hodnocení z Bookingu (9,0 / 38 recenzí a dílčí známky) je napsané natvrdo – občas aktualizovat
    v `index.html` (hledej `data-num`, `--v:` a „38“) a v `script.js` („38“, „9,3“).
