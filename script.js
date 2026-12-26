@@ -75,7 +75,7 @@ const T = {
     'hero.czech': 'Jsme Češi – se vším vám rádi poradíme česky',
     'hero.rating': '38 hodnocení na Booking.com',
     'alt.heroMain': 'Výhled z balkonu na bazén, zahradu a moře',
-    'alt.heroInset': 'Balkon se stolkem a výhledem na bazén',
+    'alt.heroInset': 'Snídaně na balkoně s výhledem na bazén',
 
     'hl.label': 'Hlavní přednosti',
     'hl.beach.t': '400 m od pláže',
@@ -131,6 +131,7 @@ const T = {
     'gal.10': 'Pohled z apartmánu na bazén a zahradu',
     'gal.11': 'Bazén v areálu',
     'gal.12': 'Večerní výhled z balkonu',
+    'gal.13': 'Snídaně na balkoně s výhledem na moře',
 
     'hosts.eyebrow': 'Kdo jsme',
     'hosts.title': 'Jsme Češi a rádi vám pomůžeme',
@@ -309,7 +310,7 @@ const T = {
     'hero.czech': 'Anfitriones checos: te ayudamos en español, inglés y checo',
     'hero.rating': '38 opiniones en Booking.com',
     'alt.heroMain': 'Vistas desde el balcón a la piscina, el jardín y el mar',
-    'alt.heroInset': 'Balcón con mesa y vistas a la piscina',
+    'alt.heroInset': 'Desayuno en el balcón con vistas a la piscina',
 
     'hl.label': 'Lo más destacado',
     'hl.beach.t': 'A 400 m de la playa',
@@ -365,6 +366,7 @@ const T = {
     'gal.10': 'Vista de la piscina y el jardín desde el apartamento',
     'gal.11': 'Piscina del complejo',
     'gal.12': 'Vista nocturna desde el balcón',
+    'gal.13': 'Desayuno en el balcón con vistas al mar',
 
     'hosts.eyebrow': 'Tus anfitriones',
     'hosts.title': 'Atención personal de anfitriones checos',

@@ -375,6 +375,7 @@ svg.i {
   .gallery { grid-template-columns: repeat(2, 1fr); gap: 8px; }
   .gallery a { border-radius: 10px; }
   .gallery a:not(:first-child) { grid-column: auto; grid-row: auto; }
+  .gallery a:last-child:nth-child(even) { grid-column: span 2; }   /* když na konci zbude jedna fotka, vyplní celou šířku */
 }
 
 /* ---------- Hostitelé ---------- */
