@@ -76,7 +76,7 @@ const T = {
     'hero.czech': 'Jsme Češi – se vším vám rádi poradíme česky',
     'hero.rating': '38 hodnocení na Booking.com',
     'alt.heroMain': 'Výhled z balkonu na bazén, zahradu a moře',
-    'alt.heroInset': 'Snídaně na balkoně s výhledem na bazén',
+    'alt.heroInset': 'Zasklený balkon se stolkem a výhledem na bazén',
 
     'hl.label': 'Hlavní přednosti',
     'hl.beach.t': '400 m od pláže',
@@ -319,7 +319,7 @@ const T = {
     'hero.czech': 'Anfitriones checos: te ayudamos en español, inglés y checo',
     'hero.rating': '38 opiniones en Booking.com',
     'alt.heroMain': 'Vistas desde el balcón a la piscina, el jardín y el mar',
-    'alt.heroInset': 'Desayuno en el balcón con vistas a la piscina',
+    'alt.heroInset': 'Balcón acristalado con mesa y vistas a la piscina',
 
     'hl.label': 'Lo más destacado',
     'hl.beach.t': 'A 400 m de la playa',
